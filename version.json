@@ -1,7 +1,8 @@
 {
-  "version": "1.23",
-  "zip": "juego-1.23.zip",
-  "sha256": "ec6eea4dc3150be61206a23a1fe49af7e3b0d8b08b36e27b20b24def7bddce6f",
+  "version": "1.24",
+  "red": 22,
+  "zip": "juego-1.24.zip",
+  "sha256": "d62feef76c075c44ba4f50ab662e9726fca496096ccbcfb44849d82fd178dbc0",
   "apk": "1.21",
   "apkFile": "ringo-adventures-1.21.apk"
 }
